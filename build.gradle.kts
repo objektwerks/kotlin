@@ -6,7 +6,7 @@ plugins {
     kotlin("plugin.serialization") version "2.5.0"
     application
     id("com.adarshr.test-logger") version "4.0.0"
-    id("com.google.devtools.ksp") version "2.3.14"
+    id("com.google.devtools.ksp") version "2.3.15"
 }
 
 application {
